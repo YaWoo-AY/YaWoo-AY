@@ -29,5 +29,5 @@ Predicts pro Valorant results map by map and simulates each series.
  
 ## Contact
  
-[LinkedIn](www.linkedin.com/in/woosung-yang-598b11317)
+[LinkedIn](https://www.linkedin.com/in/woosungyang-andrew)
  
